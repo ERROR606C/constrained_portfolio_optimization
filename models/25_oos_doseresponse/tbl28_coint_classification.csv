@@ -1,0 +1,10 @@
+pair,beta,half_life,ADF_IS,ADF_OOS,ADF_long,coint_IS,coint_OOS,formation
+V/MA,0.77,16.0,0.001,0.01,0.496,yes,yes,COINT
+KO/PEP,0.94,52.0,0.088,0.01,0.933,no,yes,not
+PSX/MPC,0.68,112.0,0.33,0.212,0.028,no,no,not
+GS/MS,0.61,72.0,0.141,0.377,0.964,no,no,not
+HD/LOW,1.23,37.0,0.039,0.412,0.195,yes,no,COINT
+JPM/BAC,0.87,75.0,0.235,0.93,0.944,no,no,not
+LMT/NOC,0.99,42.0,0.059,0.302,0.121,no,no,not
+MCD/YUM,1.01,39.0,0.035,0.041,0.003,yes,yes,COINT
+PG/CL,5.79,37.0,0.022,0.003,0.277,yes,yes,COINT

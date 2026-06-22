@@ -1,0 +1,19 @@
+% Look-ahead-free spread diagnostics (nb13 verification). \input{} this file.
+\begin{table}[t]
+\centering
+\caption{Look-ahead-free spread diagnostics on the 2018--2022 calibration window.
+The traded (returns-$\beta$) spread is indistinguishable from a random walk and
+the Johansen spread is only borderline stationary, against the $63.5$-day mean
+reversion the simulator imposes.}
+\label{tab:dgp}
+\begin{tabular}{lrrr}
+\hline
+Spread (hedge $\beta$) & ADF $p$ & Half-life (d) & Hurst \\
+\hline
+Johansen ($\beta{=}0.36$)        & 0.07 & 63.5 & 0.54 \\
+Returns ($\beta{=}0.73$, traded) & 0.64 & 231  & 0.51 \\
+\hline
+\multicolumn{4}{l}{\footnotesize Simulator-assumed reversion half-life: $63.5$ d
+(Hurst $<0.5$ $\Rightarrow$ mean-reverting).}\\
+\end{tabular}
+\end{table}

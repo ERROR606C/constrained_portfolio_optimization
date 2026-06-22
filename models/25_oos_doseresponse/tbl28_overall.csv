@@ -1,0 +1,5 @@
+,principled,general,z-rule
+Sharpe | all (n=9),-0.13 ± 0.28,+0.15 ± 0.31,-0.57 ± 0.72
+Sharpe | coint (n=4),+0.01 ± 0.27,+0.15 ± 0.40,-0.00 ± 0.41
+ann.return | all,+4% ± 2%,+9% ± 5%,+3% ± 4%
+ann.return | coint,+5% ± 2%,+7% ± 3%,+6% ± 4%

@@ -1,0 +1,25 @@
+% Out-of-sample real-data results (nb13). \input{} this file.
+\begin{table}[t]
+\centering
+\caption{Out-of-sample performance on real PSX/MPC prices. ``IS 2018--22'' is the
+cumulative return over the in-sample calibration window; the ``6mo'' columns are
+the mean over nine disjoint rolling six-month out-of-sample windows (2022--2026).
+Sharpe is the annualised daily figure.}
+\label{tab:realoos}
+\begin{tabular}{llrrr}
+\hline
+Class & Exposure & IS 2018--22 ret & 6mo mean ret & 6mo mean Sharpe \\
+\hline
+General    & Full      & $+1.57$ & $+0.16$ & $+0.96$ \\
+General    & Partial   & $+1.03$ & $+0.16$ & \textbf{$+1.20$} \\
+General    & $L{=}3$   & $-0.80$ & $+0.42$ & $+0.84$ \\
+General    & $L{=}10$  & $-1.00$ & $+1.37$ & $+0.50$ \\
+General    & $L{=}500$ & $-1.00$ & $-1.00$ & $-4.93$ \\
+Principled & Full      & $+0.20$ & $+0.00$ & $-0.50$ \\
+Principled & Partial   & $+0.30$ & $+0.01$ & $-0.16$ \\
+Principled & $L{=}3$   & $-0.15$ & $-0.03$ & $-0.46$ \\
+Principled & $L{=}10$  & $-1.00$ & $-0.15$ & $-0.44$ \\
+Principled & $L{=}500$ & $-1.00$ & $-1.00$ & $-7.49$ \\
+\hline
+\end{tabular}
+\end{table}

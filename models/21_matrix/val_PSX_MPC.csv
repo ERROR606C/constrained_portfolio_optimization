@@ -1,0 +1,7 @@
+constraint,reward,synth Sh,val Sh,seed-spread,val ret,|net|/gross
+general_partial,pnl,0.52,0.41±1.41,0.50,+0.053,0.72
+general_partial,log,0.52,0.44±1.08,0.44,+0.046,0.69
+general_partial,dsr,0.47,0.01±1.35,0.60,+0.024,0.55
+principled_partial,pnl,0.40,-0.20±1.65,0.29,+0.015,0.47
+principled_partial,log,0.44,-0.08±1.70,0.37,+0.022,0.47
+principled_partial,dsr,0.43,-0.17±2.08,0.31,+0.016,0.47

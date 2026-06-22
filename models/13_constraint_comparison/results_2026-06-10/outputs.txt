@@ -1,0 +1,210 @@
+----- cell 1 (stream:stdout) -----
+beta_center=0.7286  half_life=63.5d  theta=1.364  vol_mult=2.67
+models -> D:\rp\code\models\13_constraint_comparison
+
+----- cell 5 (stream:stdout) -----
+===     free_full | polar_constrained (L=1) ===
+  step    50,000  ret=+0.311+/-0.672  sharpe_d=+0.20  blow=0.000  gross=1.00
+  step   100,000  ret=+0.231+/-0.475  sharpe_d=+0.17  blow=0.000  gross=1.00
+  step   150,000  ret=+0.244+/-0.501  sharpe_d=+0.22  blow=0.000  gross=1.00
+  step   200,000  ret=+0.233+/-0.437  sharpe_d=+0.22  blow=0.000  gross=1.00
+  step   250,000  ret=+0.205+/-0.476  sharpe_d=+0.12  blow=0.000  gross=1.00
+  step   300,000  ret=+0.266+/-0.588  sharpe_d=+0.22  blow=0.000  gross=1.00
+  step   350,000  ret=+0.253+/-0.544  sharpe_d=+0.20  blow=0.000  gross=1.00
+  step   400,000  ret=+0.247+/-0.515  sharpe_d=+0.23  blow=0.000  gross=1.00
+  step   450,000  ret=+0.198+/-0.449  sharpe_d=+0.16  blow=0.000  gross=1.00
+  step   500,000  ret=+0.217+/-0.479  sharpe_d=+0.16  blow=0.000  gross=1.00
+  [real 2023] ret=+0.174  sharpe_d=+0.48  gross=1.00
+  -> saved free_full, 737s
+
+===  free_partial | polar_partial (L=1) ===
+  step    50,000  ret=+0.244+/-0.506  sharpe_d=+0.31  blow=0.000  gross=0.59
+  step   100,000  ret=+0.321+/-0.453  sharpe_d=+0.43  blow=0.000  gross=0.70
+  step   150,000  ret=+0.316+/-0.441  sharpe_d=+0.45  blow=0.000  gross=0.55
+  step   200,000  ret=+0.337+/-0.443  sharpe_d=+0.48  blow=0.000  gross=0.70
+  step   250,000  ret=+0.390+/-0.534  sharpe_d=+0.49  blow=0.000  gross=0.69
+  step   300,000  ret=+0.380+/-0.510  sharpe_d=+0.51  blow=0.000  gross=0.67
+  step   350,000  ret=+0.376+/-0.475  sharpe_d=+0.51  blow=0.000  gross=0.65
+  step   400,000  ret=+0.366+/-0.482  sharpe_d=+0.48  blow=0.000  gross=0.62
+  step   450,000  ret=+0.343+/-0.525  sharpe_d=+0.41  blow=0.000  gross=0.63
+  step   500,000  ret=+0.352+/-0.524  sharpe_d=+0.43  blow=0.000  gross=0.65
+  [real 2023] ret=+0.525  sharpe_d=+1.48  gross=0.89
+  -> saved free_partial, 819s
+
+===     free_lev3 | polar_levered (L=3) ===
+  step    50,000  ret=+0.861+/-3.211  sharpe_d=-0.04  blow=0.000  gross=1.82
+  step   100,000  ret=+0.763+/-1.735  sharpe_d=-0.01  blow=0.000  gross=2.31
+  step   150,000  ret=+0.629+/-1.468  sharpe_d=+0.02  blow=0.000  gross=1.59
+  step   200,000  ret=+0.706+/-1.908  sharpe_d=-0.06  blow=0.000  gross=2.27
+  step   250,000  ret=+0.691+/-1.488  sharpe_d=-0.06  blow=0.000  gross=2.60
+  step   300,000  ret=+0.754+/-1.563  sharpe_d=-0.05  blow=0.000  gross=2.80
+  step   350,000  ret=+0.684+/-1.481  sharpe_d=-0.04  blow=0.000  gross=2.49
+  step   400,000  ret=+0.744+/-1.592  sharpe_d=-0.05  blow=0.000  gross=2.43
+  step   450,000  ret=+0.719+/-1.476  sharpe_d=-0.05  blow=0.000  gross=2.45
+  step   500,000  ret=+0.646+/-1.364  sharpe_d=-0.03  blow=0.000  gross=2.16
+  [real 2023] ret=+0.929  sharpe_d=+0.78  gross=2.80
+  -> saved free_lev3, 727s
+
+===    free_lev10 | polar_levered (L=10) ===
+  step    50,000  ret=+0.389+/-3.560  sharpe_d=-0.68  blow=0.280  gross=5.22
+  step   100,000  ret=+1.747+/-8.958  sharpe_d=-0.70  blow=0.340  gross=4.94
+  step   150,000  ret=+0.688+/-3.872  sharpe_d=-0.78  blow=0.380  gross=4.72
+  step   200,000  ret=+0.051+/-2.598  sharpe_d=-0.88  blow=0.420  gross=5.64
+  step   250,000  ret=-0.355+/-1.375  sharpe_d=-0.84  blow=0.400  gross=5.65
+  step   300,000  ret=-0.335+/-1.500  sharpe_d=-0.88  blow=0.420  gross=6.12
+  step   350,000  ret=-0.179+/-2.224  sharpe_d=-0.92  blow=0.440  gross=6.49
+  step   400,000  ret=-0.304+/-1.662  sharpe_d=-0.92  blow=0.440  gross=6.49
+  step   450,000  ret=-0.410+/-1.586  sharpe_d=-0.89  blow=0.460  gross=6.43
+  step   500,000  ret=-0.397+/-1.704  sharpe_d=-0.95  blow=0.440  gross=6.54
+  [real 2023] ret=-0.366  sharpe_d=-0.23  gross=6.74
+  -> saved free_lev10, 668s
+
+===   free_lev500 | polar_levered (L=500) ===
+  step    50,000  ret=-1.000+/-0.000  sharpe_d=+nan  blow=1.000  gross=263.36
+  step   100,000  ret=-1.000+/-0.000  sharpe_d=+nan  blow=1.000  gross=254.10
+  step   150,000  ret=-1.000+/-0.000  sharpe_d=+nan  blow=1.000  gross=281.41
+  step   200,000  ret=-1.000+/-0.000  sharpe_d=+nan  blow=1.000  gross=310.83
+  step   250,000  ret=-1.000+/-0.000  sharpe_d=+nan  blow=1.000  gross=305.90
+  step   300,000  ret=-1.000+/-0.000  sharpe_d=+nan  blow=1.000  gross=289.82
+  step   350,000  ret=-1.000+/-0.000  sharpe_d=+nan  blow=1.000  gross=281.75
+  step   400,000  ret=-1.000+/-0.000  sharpe_d=+nan  blow=1.000  gross=278.39
+  step   450,000  ret=-1.000+/-0.000  sharpe_d=+nan  blow=1.000  gross=280.41
+  step   500,000  ret=-1.000+/-0.000  sharpe_d=+nan  blow=1.000  gross=274.14
+  [real 2023] ret=-1.000  sharpe_d=-7.25  gross=256.18
+  -> saved free_lev500, 1055s
+
+===    hedge_full | hedged_constrained (L=1) ===
+  step    50,000  ret=+0.153+/-0.286  sharpe_d=+0.22  blow=0.000  gross=1.00
+  step   100,000  ret=+0.173+/-0.320  sharpe_d=+0.27  blow=0.000  gross=1.00
+  step   150,000  ret=+0.210+/-0.357  sharpe_d=+0.36  blow=0.000  gross=1.00
+  step   200,000  ret=+0.159+/-0.306  sharpe_d=+0.25  blow=0.000  gross=1.00
+  step   250,000  ret=+0.189+/-0.386  sharpe_d=+0.28  blow=0.000  gross=1.00
+  step   300,000  ret=+0.164+/-0.366  sharpe_d=+0.22  blow=0.000  gross=1.00
+  step   350,000  ret=+0.151+/-0.313  sharpe_d=+0.21  blow=0.000  gross=1.00
+  step   400,000  ret=+0.149+/-0.323  sharpe_d=+0.19  blow=0.000  gross=1.00
+  step   450,000  ret=+0.139+/-0.294  sharpe_d=+0.18  blow=0.000  gross=1.00
+  step   500,000  ret=+0.165+/-0.337  sharpe_d=+0.24  blow=0.000  gross=1.00
+  [real 2023] ret=-0.031  sharpe_d=-0.77  gross=1.00
+  -> saved hedge_full, 616s
+
+=== hedge_partial | hedged_partial (L=1) ===
+  step    50,000  ret=+0.161+/-0.238  sharpe_d=+0.33  blow=0.000  gross=0.77
+  step   100,000  ret=+0.188+/-0.297  sharpe_d=+0.36  blow=0.000  gross=0.84
+  step   150,000  ret=+0.222+/-0.386  sharpe_d=+0.43  blow=0.000  gross=0.86
+  step   200,000  ret=+0.211+/-0.424  sharpe_d=+0.42  blow=0.000  gross=0.84
+  step   250,000  ret=+0.207+/-0.296  sharpe_d=+0.47  blow=0.000  gross=0.81
+  step   300,000  ret=+0.228+/-0.398  sharpe_d=+0.47  blow=0.000  gross=0.86
+  step   350,000  ret=+0.229+/-0.409  sharpe_d=+0.47  blow=0.000  gross=0.86
+  step   400,000  ret=+0.207+/-0.351  sharpe_d=+0.43  blow=0.000  gross=0.87
+  step   450,000  ret=+0.201+/-0.365  sharpe_d=+0.40  blow=0.000  gross=0.88
+  step   500,000  ret=+0.242+/-0.546  sharpe_d=+0.44  blow=0.000  gross=0.90
+  [real 2023] ret=-0.036  sharpe_d=-1.02  gross=0.74
+  -> saved hedge_partial, 613s
+
+===    hedge_lev3 | hedged_levered (L=3) ===
+  step    50,000  ret=+0.308+/-0.863  sharpe_d=+0.07  blow=0.000  gross=2.30
+  step   100,000  ret=+0.436+/-1.059  sharpe_d=+0.10  blow=0.000  gross=2.47
+  step   150,000  ret=+0.404+/-1.099  sharpe_d=+0.07  blow=0.000  gross=2.42
+  step   200,000  ret=+0.517+/-1.666  sharpe_d=+0.10  blow=0.000  gross=2.36
+  step   250,000  ret=+0.417+/-1.139  sharpe_d=+0.09  blow=0.000  gross=2.39
+  step   300,000  ret=+0.487+/-1.392  sharpe_d=+0.08  blow=0.000  gross=2.37
+  step   350,000  ret=+0.349+/-1.006  sharpe_d=+0.01  blow=0.000  gross=2.45
+  step   400,000  ret=+0.449+/-1.445  sharpe_d=+0.01  blow=0.000  gross=2.44
+  step   450,000  ret=+0.479+/-1.688  sharpe_d=+0.01  blow=0.000  gross=2.45
+  step   500,000  ret=+0.343+/-1.131  sharpe_d=-0.02  blow=0.000  gross=2.51
+  [real 2023] ret=-0.283  sharpe_d=-1.50  gross=1.91
+  -> saved hedge_lev3, 621s
+
+===   hedge_lev10 | hedged_levered (L=10) ===
+  step    50,000  ret=+1.187+/-6.912  sharpe_d=-0.52  blow=0.160  gross=7.49
+  step   100,000  ret=+0.932+/-6.588  sharpe_d=-0.56  blow=0.180  gross=7.50
+  step   150,000  ret=+1.101+/-6.972  sharpe_d=-0.57  blow=0.180  gross=8.37
+  step   200,000  ret=+0.287+/-4.226  sharpe_d=-0.62  blow=0.200  gross=8.94
+  step   250,000  ret=-0.093+/-2.386  sharpe_d=-0.62  blow=0.220  gross=8.76
+  step   300,000  ret=+1.457+/-13.413  sharpe_d=-0.65  blow=0.240  gross=8.82
+  step   350,000  ret=+0.641+/-7.603  sharpe_d=-0.61  blow=0.200  gross=8.84
+  step   400,000  ret=+13.191+/-91.419  sharpe_d=-0.57  blow=0.180  gross=8.97
+  step   450,000  ret=+6.334+/-45.325  sharpe_d=-0.58  blow=0.180  gross=8.92
+  step   500,000  ret=+7.135+/-52.559  sharpe_d=-0.57  blow=0.180  gross=8.96
+  [real 2023] ret=-0.737  sharpe_d=-1.32  gross=9.78
+  -> saved hedge_lev10, 615s
+
+===  hedge_lev500 | hedged_levered (L=500) ===
+  step    50,000  ret=-1.000+/-0.000  sharpe_d=+nan  blow=1.000  gross=317.08
+  step   100,000  ret=-1.000+/-0.000  sharpe_d=+nan  blow=1.000  gross=355.94
+  step   150,000  ret=-1.000+/-0.000  sharpe_d=+nan  blow=1.000  gross=348.35
+  step   200,000  ret=-1.000+/-0.000  sharpe_d=+nan  blow=1.000  gross=382.95
+  step   250,000  ret=-1.000+/-0.000  sharpe_d=+nan  blow=1.000  gross=390.94
+  step   300,000  ret=-1.000+/-0.000  sharpe_d=+nan  blow=1.000  gross=398.19
+  step   350,000  ret=-1.000+/-0.000  sharpe_d=+nan  blow=1.000  gross=405.19
+  step   400,000  ret=-1.000+/-0.000  sharpe_d=+nan  blow=1.000  gross=408.08
+  step   450,000  ret=-1.000+/-0.000  sharpe_d=+nan  blow=1.000  gross=416.27
+  step   500,000  ret=-1.000+/-0.000  sharpe_d=+nan  blow=1.000  gross=421.22
+  [real 2023] ret=-1.000  sharpe_d=+nan  gross=500.00
+  -> saved hedge_lev500, 1079s
+
+ALL DONE in 127.5 min
+
+----- cell 11 (stream:stdout) -----
+=== final synthetic metrics: 200 ep, rf=0.05, 500,000 steps, reward=pnl, beta_hat=rolling_ols ===
+                   free_full free_partial  free_lev3 free_lev10 free_lev500 hedge_full hedge_partial hedge_lev3 hedge_lev10    hedge_lev500
+mean ann. return    0.267651       0.3776   1.867414   1.329747   -0.973428    0.18969      0.178204   0.328968   -0.354623            -1.0
+geom. ann. return   0.162584      0.27543   0.155262  -0.999598   -0.999999    0.15679      0.149548   0.096412   -0.989897       -0.999999
+ann. volatility     0.584757     0.621182  11.093626  21.555424    0.375783    0.30699      0.272115   1.013285    1.306848             0.0
+Sharpe (excess rf)  0.372208     0.527381   0.163825    0.05937   -2.723455   0.455031      0.471137    0.27531   -0.309617 -7672615.112702
+Sharpe (daily, NW)  0.229482     0.484333   0.076845  -0.931661   -9.122613   0.336171      0.342885   0.054783   -0.640228       -8.251359
+median return       0.126858     0.256329   0.112403  -0.999178        -1.0   0.136494      0.122084   0.130489   -0.892098            -1.0
+worst episode      -0.643738    -0.581874  -0.976699       -1.0        -1.0   -0.42707     -0.380652  -0.944738        -1.0            -1.0
+best episode        4.678464     3.839508   151.8844  300.79701    4.314374   1.624504       1.27886   8.038703    7.726385       -0.999998
+blow-up rate             0.0          0.0        0.0      0.475         1.0        0.0           0.0        0.0       0.235             1.0
+mean gross               1.0     0.638575   2.091304   6.443481  290.490195        1.0      0.892198   2.536041     8.83934      401.428834
+mean cash weight         0.0     0.361425  -1.091304  -5.443481 -289.490195        0.0      0.107802  -1.536041    -7.83934     -400.428834
+worst step logret  -0.517558    -0.296421  -2.276018 -27.631021  -27.631021  -0.278611     -0.248916  -1.308904  -27.631021      -27.631021
+any non-finite         False        False      False      False       False      False         False      False       False           False
+
+----- cell 13 (stream:stdout) -----
+=== real-data OOS (~2023, single deterministic pass) ===
+                   free_full  free_partial  free_lev3  free_lev10  free_lev500  hedge_full  hedge_partial  hedge_lev3  hedge_lev10  hedge_lev500
+total return           0.174         0.525      0.929      -0.366       -1.000      -0.031         -0.036      -0.283       -0.737          -1.0
+Sharpe (daily,NW)      0.484         1.476      0.775      -0.231       -7.252      -0.768         -1.016      -1.503       -1.324           NaN
+blow-up                0.000         0.000      0.000       0.000        1.000       0.000          0.000       0.000        0.000           1.0
+mean gross             1.000         0.889      2.798       6.742      256.177       1.000          0.744       1.911        9.784         500.0
+
+----- cell 15 (stream:stdout) -----
+10 windows: ['2018-2022 (in-sample)', '2022-01', '2022-07', '2023-01', '2023-07', '2024-01', '2024-07', '2025-01', '2025-07', '2026-01']
+done free_full
+done free_partial
+done free_lev3
+done free_lev10
+done free_lev500
+done hedge_full
+done hedge_partial
+done hedge_lev3
+done hedge_lev10
+done hedge_lev500
+
+=== per-window total return (in-sample + 6-month blocks) ===
+               2018-2022 (in-sample)  2022-01  2022-07  2023-01  2023-07  2024-01  2024-07  2025-01  2025-07  2026-01  6mo mean  6mo std
+free_full                      1.567    0.147    0.474    0.067    0.141    0.020    0.047    0.438   -0.014    0.087     0.156    0.178
+free_partial                   1.034    0.229    0.276    0.048    0.446    0.080    0.019    0.227    0.026    0.055     0.156    0.147
+free_lev3                     -0.799    0.389    0.860   -0.087    1.066    0.057   -0.070    0.924   -0.154    0.812     0.422    0.497
+free_lev10                    -1.000   -0.836    2.997   -0.859    5.158    2.654    0.214    1.098   -0.666    2.548     1.367    2.104
+free_lev500                   -1.000   -1.000   -1.000   -1.000   -1.000   -1.000   -1.000   -1.000   -1.000   -1.000    -1.000    0.000
+hedge_full                     0.204   -0.051    0.029    0.019   -0.066    0.023    0.019   -0.027    0.022    0.007    -0.003    0.036
+hedge_partial                  0.301    0.005    0.026   -0.046    0.013    0.002    0.015    0.017    0.078    0.007     0.013    0.032
+hedge_lev3                    -0.153   -0.087   -0.009   -0.065   -0.248   -0.085   -0.014    0.027    0.211   -0.032    -0.033    0.121
+hedge_lev10                   -0.998   -0.585   -0.421   -0.613   -0.354    0.529    0.281   -0.662    0.397    0.103    -0.147    0.473
+hedge_lev500                  -1.000   -1.000   -1.000   -1.000   -1.000   -1.000   -1.000   -1.000   -1.000   -1.000    -1.000    0.000
+
+=== per-window annualized daily Sharpe ===
+               2018-2022 (in-sample)  2022-01  2022-07  2023-01  2023-07  2024-01  2024-07  2025-01  2025-07  2026-01  6mo mean
+free_full                       0.44     0.60     2.07     0.28     1.47    -0.08     0.47     2.93    -0.40     1.29      0.96
+free_partial                    0.29     1.00     1.27     0.16     3.56     2.53    -0.10     1.60     0.02     0.75      1.20
+free_lev3                      -0.36     0.54     1.14    -0.25     2.32     0.64    -0.36     1.59    -0.54     2.49      0.84
+free_lev10                     -0.81    -1.09     0.86    -1.47     2.49     2.30     0.27     0.62    -1.15     1.70      0.50
+free_lev500                    -7.48    -2.57      NaN    -7.25    -4.45      NaN      NaN    -3.41    -6.97      NaN     -4.93
+hedge_full                     -0.09    -1.11     0.08    -0.09    -2.01    -0.00    -0.12    -0.85    -0.06    -0.34     -0.50
+hedge_partial                   0.03    -0.29     0.03    -1.35    -0.42    -0.51    -0.20    -0.11     1.72    -0.34     -0.16
+hedge_lev3                     -0.22    -0.58    -0.22    -0.65    -2.77    -0.88    -0.30     0.03     1.70    -0.43     -0.46
+hedge_lev10                    -1.06    -1.28    -1.01    -1.70    -1.00     1.24     0.70    -1.99     0.80     0.26     -0.44
+hedge_lev500                     NaN    -7.43      NaN      NaN    -4.71      NaN    -8.61    -8.85    -7.83      NaN     -7.49

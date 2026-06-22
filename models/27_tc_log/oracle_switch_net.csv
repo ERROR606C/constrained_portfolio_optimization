@@ -1,0 +1,5 @@
+,alpha-Sharpe (±seed),% cells > 0,median
+always general,-0.39 ± 0.06,45%,-0.41
+always principled,-0.43 ± 0.15,36%,-0.50
+regime switch (arb>0->principled),-0.09 ± 0.05,54%,+0.31
+"oracle (max/cell, look-ahead)",+0.39 ± 0.06,67%,+0.53

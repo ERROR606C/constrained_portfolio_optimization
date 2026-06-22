@@ -1,0 +1,17 @@
+pair,constraint,fold,recal (single),recal fund,static (nb21),recal-static
+V/MA,general_partial,2023-01,+0.76±1.23,+1.26,+0.76±1.23,+0.00
+V/MA,general_partial,2023-07,+0.85±0.79,+1.13,+0.32±0.81,+0.53
+V/MA,general_partial,2024-01,-0.06±0.89,-0.04,-0.43±0.73,+0.36
+V/MA,general_partial,2024-07,+0.60±0.20,+0.61,+0.60±0.88,-0.00
+V/MA,principled_partial,2023-01,+0.45±0.40,+0.47,+0.45±0.40,-0.00
+V/MA,principled_partial,2023-07,-0.39±0.29,-0.43,-0.34±0.47,-0.06
+V/MA,principled_partial,2024-01,-0.03±0.13,-0.03,-0.26±0.52,+0.24
+V/MA,principled_partial,2024-07,-0.53±0.31,-0.55,-0.71±0.29,+0.18
+XOM/CVX,general_partial,2023-01,-0.17±0.55,-0.20,-0.17±0.55,-0.00
+XOM/CVX,general_partial,2023-07,-0.15±1.04,+0.28,-0.19±0.45,+0.03
+XOM/CVX,general_partial,2024-01,+0.09±1.17,+0.18,+0.31±0.50,-0.22
+XOM/CVX,general_partial,2024-07,-1.80±0.39,-2.21,-0.93±0.53,-0.88
+XOM/CVX,principled_partial,2023-01,-1.05±0.51,-1.15,-1.05±0.51,+0.00
+XOM/CVX,principled_partial,2023-07,+0.89±0.82,+0.95,+0.65±0.64,+0.24
+XOM/CVX,principled_partial,2024-01,+2.45±0.56,+2.98,+1.98±0.96,+0.46
+XOM/CVX,principled_partial,2024-07,+0.34±0.58,+0.40,+0.42±0.37,-0.07

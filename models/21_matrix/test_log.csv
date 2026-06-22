@@ -1,0 +1,9 @@
+pair,constraint,test Sh,test ret
+V/MA,general_partial,0.44±0.80,+0.074
+V/MA,principled_partial,0.37±1.16,+0.051
+XOM/CVX,general_partial,0.53±0.97,+0.068
+XOM/CVX,principled_partial,0.10±1.10,+0.026
+KO/PEP,general_partial,-0.76±1.38,+0.008
+KO/PEP,principled_partial,-0.89±2.35,-0.008
+PSX/MPC,general_partial,0.99±1.21,+0.116
+PSX/MPC,principled_partial,-0.29±1.41,+0.003

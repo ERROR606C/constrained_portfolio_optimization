@@ -1,0 +1,25 @@
+% Synthetic validation results (nb13). \input{} this file.
+\begin{table}[t]
+\centering
+\caption{Synthetic validation performance (200 held-out episodes, single seed,
+$5\times10^5$ training steps). Sharpe$_d$ is the annualised daily Newey--West
+Sharpe; ``Gross'' is mean $\lVert w\rVert_1$; ``Blow-up'' is the per-episode ruin
+rate.}
+\label{tab:synthetic}
+\begin{tabular}{llrrrrr}
+\hline
+Class & Exposure & Ann.\ ret & Ann.\ vol & Sharpe$_d$ & Blow-up & Gross \\
+\hline
+General    & Full      & 0.27  & 0.58 & 0.23           & 0.00 & 1.00 \\
+General    & Partial   & 0.38  & 0.62 & \textbf{0.48}  & 0.00 & 0.64 \\
+General    & $L{=}3$   & 1.87  & 11.1 & 0.08           & 0.00 & 2.09 \\
+General    & $L{=}10$  & 1.33  & 21.6 & $-0.93$        & 0.48 & 6.44 \\
+General    & $L{=}500$ & $-0.97$ & 0.38 & $-9.12$      & 1.00 & 290  \\
+Principled & Full      & 0.19  & 0.31 & 0.34           & 0.00 & 1.00 \\
+Principled & Partial   & 0.18  & 0.27 & 0.34           & 0.00 & 0.89 \\
+Principled & $L{=}3$   & 0.33  & 1.01 & 0.05           & 0.00 & 2.54 \\
+Principled & $L{=}10$  & $-0.35$ & 1.31 & $-0.64$      & 0.24 & 8.84 \\
+Principled & $L{=}500$ & $-1.00$ & 0.00 & $-8.25$      & 1.00 & 401  \\
+\hline
+\end{tabular}
+\end{table}

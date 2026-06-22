@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+# Virtual environments
+.venv/
+venv/
+env/
+# Jupyter
+.ipynb_checkpoints/
+# Cached market data (downloaded via yfinance, regenerable)
+.cache/
+# Trained agents + run artifacts (large binaries — share via Release/LFS, not git)
+models/**/*.zip
+models/**/*.pkl
+# Generated paper figures (regenerable from the notebooks)
+# pairs_rl/notebooks/figs/      # <- uncomment to exclude; leave commented to ship them
+# Logs / tensorboard
+*.log
+runs/
+tb_logs/
+# IDE / editors / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+# Local agent tooling / secrets
+.claude/
+.env

@@ -1,0 +1,84 @@
+----- cell 5 (stream:stdout) -----
+signal daily Sharpe=0.29  sigma=0.00311  trade-frac=0.32
+theory: Kelly g*=5.90  mean_var g*=3.73  (pnl -> cap)
+
+----- cell 7 (stream:stdout) -----
+=== reward=     pnl  L=    3 ===
+    20,000  gross=    0.89  blow=0.000  sharpe_d=+0.12
+    40,000  gross=    0.97  blow=0.000  sharpe_d=+0.01
+    60,000  gross=    0.98  blow=0.000  sharpe_d=+0.10
+    80,000  gross=    1.01  blow=0.000  sharpe_d=+0.13
+   100,000  gross=    0.95  blow=0.000  sharpe_d=+0.14
+   120,000  gross=    1.04  blow=0.000  sharpe_d=+0.00
+=== reward=     pnl  L=   10 ===
+    20,000  gross=    0.56  blow=0.000  sharpe_d=+0.12
+    40,000  gross=    1.08  blow=0.000  sharpe_d=+0.15
+    60,000  gross=    1.22  blow=0.000  sharpe_d=+0.12
+    80,000  gross=    1.54  blow=0.000  sharpe_d=+0.29
+   100,000  gross=    1.65  blow=0.000  sharpe_d=-0.07
+   120,000  gross=    1.79  blow=0.000  sharpe_d=-0.14
+=== reward=     pnl  L=  500 ===
+    20,000  gross=   23.05  blow=1.000  sharpe_d=-1.91
+    40,000  gross=   28.35  blow=1.000  sharpe_d=-2.97
+    60,000  gross=   22.22  blow=1.000  sharpe_d=-2.66
+    80,000  gross=   17.96  blow=1.000  sharpe_d=-2.03
+   100,000  gross=   20.73  blow=1.000  sharpe_d=-2.53
+   120,000  gross=   21.73  blow=1.000  sharpe_d=-2.29
+=== reward=     log  L=    3 ===
+    20,000  gross=    0.87  blow=0.000  sharpe_d=+0.11
+    40,000  gross=    0.92  blow=0.000  sharpe_d=+0.08
+    60,000  gross=    0.89  blow=0.000  sharpe_d=+0.10
+    80,000  gross=    0.91  blow=0.000  sharpe_d=+0.12
+   100,000  gross=    0.83  blow=0.000  sharpe_d=+0.15
+   120,000  gross=    0.94  blow=0.000  sharpe_d=+0.09
+=== reward=     log  L=   10 ===
+    20,000  gross=    0.36  blow=0.000  sharpe_d=+0.08
+    40,000  gross=    0.73  blow=0.000  sharpe_d=+0.27
+    60,000  gross=    0.60  blow=0.000  sharpe_d=-0.07
+    80,000  gross=    0.82  blow=0.000  sharpe_d=-0.06
+   100,000  gross=    1.16  blow=0.000  sharpe_d=-0.03
+   120,000  gross=    1.00  blow=0.000  sharpe_d=-0.03
+=== reward=     log  L=  500 ===
+    20,000  gross=    0.00  blow=0.000  sharpe_d=+nan
+    40,000  gross=    0.00  blow=0.000  sharpe_d=+nan
+    60,000  gross=    0.00  blow=0.000  sharpe_d=+nan
+    80,000  gross=    0.00  blow=0.000  sharpe_d=+nan
+   100,000  gross=    0.00  blow=0.000  sharpe_d=-0.18
+   120,000  gross=    0.00  blow=0.033  sharpe_d=-0.18
+=== reward=mean_var  L=    3 ===
+    20,000  gross=    0.85  blow=0.000  sharpe_d=+0.11
+    40,000  gross=    0.89  blow=0.000  sharpe_d=+0.16
+    60,000  gross=    0.83  blow=0.000  sharpe_d=+0.11
+    80,000  gross=    0.84  blow=0.000  sharpe_d=+0.20
+   100,000  gross=    0.74  blow=0.000  sharpe_d=+0.21
+   120,000  gross=    0.89  blow=0.000  sharpe_d=+0.18
+=== reward=mean_var  L=   10 ===
+    20,000  gross=    0.31  blow=0.000  sharpe_d=+0.05
+    40,000  gross=    0.52  blow=0.000  sharpe_d=+0.28
+    60,000  gross=    0.15  blow=0.000  sharpe_d=-0.00
+    80,000  gross=    0.25  blow=0.000  sharpe_d=+0.17
+   100,000  gross=    0.10  blow=0.000  sharpe_d=+0.04
+   120,000  gross=    0.04  blow=0.000  sharpe_d=-0.14
+=== reward=mean_var  L=  500 ===
+    20,000  gross=    0.26  blow=0.033  sharpe_d=-0.19
+    40,000  gross=    0.12  blow=0.000  sharpe_d=+0.10
+    60,000  gross=    0.02  blow=0.000  sharpe_d=+0.27
+    80,000  gross=    0.04  blow=0.000  sharpe_d=+0.21
+   100,000  gross=    0.00  blow=0.000  sharpe_d=+nan
+   120,000  gross=    0.00  blow=0.000  sharpe_d=+nan
+ALL DONE in 38.3 min
+
+----- cell 9 (ERROR) -----
+[31m---------------------------------------------------------------------------[39m
+[31mKeyError[39m                                  Traceback (most recent call last)
+[36mCell[39m[36m [39m[32mIn[10][39m[32m, line 7[39m
+[32m      3[39m     [38;5;28;01mfor[39;00m L [38;5;28;01min[39;00m LEVERAGES:
+[32m      4[39m         s = final[(reward, L)]
+[32m      5[39m         rows.append({'reward': reward, 'L': L, 'final gross': s['mean_gross'],
+[32m      6[39m                      [33m'gross/cap'[39m: s[[33m'mean_gross'[39m] / L, [33m'blow-up'[39m: s[[33m'blow_rate'[39m],
+[32m----> [39m[32m7[39m                      [33m'Sharpe_d'[39m: s[[33m'sharpe_daily'[39m], [33m'cum ret'[39m: s[[33m'cumret'[39m]})
+[32m      8[39m res_df = pd.DataFrame(rows)
+[32m      9[39m print([33m'=== leverage x reward (100-ep synthetic eval, after start-low training) ==='[39m)
+[32m     10[39m print(res_df.round([32m3[39m).to_string(index=[38;5;28;01mFalse[39;00m))
+
+[31mKeyError[39m: 'cumret'

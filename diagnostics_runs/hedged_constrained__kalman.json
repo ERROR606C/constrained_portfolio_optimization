@@ -1,0 +1,25 @@
+{
+  "beta_hat": "kalman",
+  "translator": "hedged_constrained",
+  "beta_drift": 0.25,
+  "train_steps": 6000,
+  "n_eval_ep": 30,
+  "rf": 0.05,
+  "kalman_delta": 0.0001,
+  "kalman_obs_var": 0.001,
+  "metrics": {
+    "geo_mean": -0.12028760358557022,
+    "arith_mean": -0.0759590933577501,
+    "vol": 0.3100621664134482,
+    "sharpe": -0.40623819027888636,
+    "median": -0.13078013413088913,
+    "worst": -0.6283921731022455,
+    "best": 0.9320848012237806,
+    "n": 30,
+    "any_nonfinite": false,
+    "blow_rate": 0.0,
+    "mean_gross": 1.0,
+    "mean_cash": 0.0,
+    "min_step_r": -0.2986768797152162
+  }
+}
